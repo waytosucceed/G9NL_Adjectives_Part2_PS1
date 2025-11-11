@@ -1,0 +1,122 @@
+{
+  "heading": "Adjectives Part 2",
+  "topics": [
+    {
+      "heading": "Adjectives Part 2",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Which of the following sentences includes a demonstrative adjective correctly modifying a plural noun?"],
+    "options": [
+      { "text": "This is what we’ve been training for all year." },
+      { "text": "Those challenges were tougher than we anticipated." },
+      { "text": "That felt like the right decision to make under pressure." },
+      { "text": "These have already been submitted to the review panel." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Choose the sentence that uses an interrogative adjective."],
+    "options": [
+      { "text": "What happened after the speaker concluded his remarks?" },
+      { "text": "Who among them understood the final instructions?" },
+      { "text": "Which topic did you select for your comparative essay?" },
+      { "text": "What is the most effective method to summarise this report?" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which of the following contains a possessive adjective?"],
+    "options": [
+      { "text": "That idea was entirely <b><u></i>hers</i></u></b>, and she deserves full credit." },
+      { "text": "<b><u></i>Yours</i></u></b> was the clearest response in the entire debate." },
+      { "text": "<b><u></i>Their</i></u></b> project earned high praise from all the judges." },
+      { "text": "The responsibility is <b><u></i>mine</i></u></b>, and I accept the outcome." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which sentence includes a limiting adjective?"],
+    "options": [
+      { "text": "No answer satisfied the panel’s expectations." },
+      { "text": "His entries were removed due to technical issues." },
+      { "text": "He added a compelling argument during the discussion." },
+      { "text": "Beautiful paintings lined the gallery walls." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["Identify the sentence that uses a demonstrative adjective."],
+    "options": [
+      { "text": "These findings contradict the results from last year’s study." },
+      { "text": "That went better than expected, considering the time limit." },
+      { "text": "Those were collected from a different location entirely." },
+      { "text": "This seems unrelated to the central theme." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which of the following contains an interrogative adjective?"],
+    "options": [
+      { "text": "What is your reason for making that claim?" },
+      { "text": "Who was the clear winner tonight?" },
+      { "text": "Which sources can be considered reliable under scrutiny?" },
+      { "text": "Who submitted the final report on time?" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["In which sentence are both a possessive adjective and a possessive pronoun used?"],
+    "options": [
+      { "text": "His remarks were thorough, and hers were more concise." },
+      { "text": "Your feedback helped clarify the confusing section." },
+      { "text": "Their conclusion matched the initial hypothesis." },
+      { "text": "I admired her dedication to the task." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which sentence demonstrates the use of a limiting adjective to specify quantity?"],
+    "options": [
+      { "text": "That idea is certainly innovative." },
+      { "text": "Most of the essay lacked structural coherence." },
+      { "text": "She completed the task with exceptional precision." },
+      { "text": "Few students chose to retake the assessment." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which sentence uses “that” as a demonstrative adjective rather than a pronoun?"],
+    "options": [
+      { "text": "That was a risky decision under those circumstances." },
+      { "text": "I’ve never read that article on social ethics." },
+      { "text": "That changed the entire outcome of the trial." },
+      { "text": "That is not what I expected at all." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which sentence is not using a possessive adjective?"],
+    "options": [
+      { "text": "Their efforts exceeded all expectations during the crisis." },
+      { "text": "His idea revolutionised the entire department’s strategy." },
+      { "text": "The proposal was yours." },
+      { "text": "Our results were in line with the predicted outcome." }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
